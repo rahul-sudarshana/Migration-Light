@@ -1,0 +1,1477 @@
+[
+  {
+    "method": "admin.analytics.getFile",
+    "url": "https://api.slack.com/methods/admin.analytics.getFile",
+    "description": "Retrieve analytics data for a given date, presented as a compressed JSON file"
+  },
+  {
+    "method": "admin.apps.activities.list",
+    "url": "https://api.slack.com/methods/admin.apps.activities.list",
+    "description": "Get logs for a specified team/org"
+  },
+  {
+    "method": "admin.apps.approve",
+    "url": "https://api.slack.com/methods/admin.apps.approve",
+    "description": "Approve an app for installation on a workspace."
+  },
+  {
+    "method": "admin.apps.clearResolution",
+    "url": "https://api.slack.com/methods/admin.apps.clearResolution",
+    "description": "Clear an app resolution"
+  },
+  {
+    "method": "admin.apps.restrict",
+    "url": "https://api.slack.com/methods/admin.apps.restrict",
+    "description": "Restrict an app for installation on a workspace."
+  },
+  {
+    "method": "admin.apps.uninstall",
+    "url": "https://api.slack.com/methods/admin.apps.uninstall",
+    "description": "Uninstall an app from one or many workspaces, or an entire enterprise organization."
+  },
+  {
+    "method": "admin.apps.approved.list",
+    "url": "https://api.slack.com/methods/admin.apps.approved.list",
+    "description": "List approved apps for an org or workspace."
+  },
+  {
+    "method": "admin.apps.config.lookup",
+    "url": "https://api.slack.com/methods/admin.apps.config.lookup",
+    "description": "Look up the app config for connectors by their IDs"
+  },
+  {
+    "method": "admin.apps.config.set",
+    "url": "https://api.slack.com/methods/admin.apps.config.set",
+    "description": "Set the app config for a connector"
+  },
+  {
+    "method": "admin.apps.requests.cancel",
+    "url": "https://api.slack.com/methods/admin.apps.requests.cancel",
+    "description": "Cancel app request for team"
+  },
+  {
+    "method": "admin.apps.requests.list",
+    "url": "https://api.slack.com/methods/admin.apps.requests.list",
+    "description": "List app requests for a team/workspace."
+  },
+  {
+    "method": "admin.apps.restricted.list",
+    "url": "https://api.slack.com/methods/admin.apps.restricted.list",
+    "description": "List restricted apps for an org or workspace."
+  },
+  {
+    "method": "admin.audit.anomaly.allow.getItem",
+    "url": "https://api.slack.com/methods/admin.audit.anomaly.allow.getItem",
+    "description": "API to allow enterprise grid admins to read the allow list of IP blocks and ASNs from the enterprise configuration."
+  },
+  {
+    "method": "admin.audit.anomaly.allow.updateItem",
+    "url": "https://api.slack.com/methods/admin.audit.anomaly.allow.updateItem",
+    "description": "API to allow enterprise grid admins to write/overwrite the allow list of IP blocks and ASNs from the enterprise configuration."
+  },
+  {
+    "method": "admin.auth.policy.assignEntities",
+    "url": "https://api.slack.com/methods/admin.auth.policy.assignEntities",
+    "description": "Assign entities to a particular authentication policy."
+  },
+  {
+    "method": "admin.auth.policy.getEntities",
+    "url": "https://api.slack.com/methods/admin.auth.policy.getEntities",
+    "description": "Fetch all the entities assigned to a particular authentication policy by name."
+  },
+  {
+    "method": "admin.auth.policy.removeEntities",
+    "url": "https://api.slack.com/methods/admin.auth.policy.removeEntities",
+    "description": "Remove specified entities from a specified authentication policy."
+  },
+  {
+    "method": "admin.barriers.create",
+    "url": "https://api.slack.com/methods/admin.barriers.create",
+    "description": "Create an Information Barrier"
+  },
+  {
+    "method": "admin.barriers.delete",
+    "url": "https://api.slack.com/methods/admin.barriers.delete",
+    "description": "Delete an existing Information Barrier"
+  },
+  {
+    "method": "admin.barriers.list",
+    "url": "https://api.slack.com/methods/admin.barriers.list",
+    "description": "Get all Information Barriers for your organization"
+  },
+  {
+    "method": "admin.barriers.update",
+    "url": "https://api.slack.com/methods/admin.barriers.update",
+    "description": "Update an existing Information Barrier"
+  },
+  {
+    "method": "admin.conversations.archive",
+    "url": "https://api.slack.com/methods/admin.conversations.archive",
+    "description": "Archive a public or private channel."
+  },
+  {
+    "method": "admin.conversations.bulkArchive",
+    "url": "https://api.slack.com/methods/admin.conversations.bulkArchive",
+    "description": "Archive public or private channels in bulk."
+  },
+  {
+    "method": "admin.conversations.bulkDelete",
+    "url": "https://api.slack.com/methods/admin.conversations.bulkDelete",
+    "description": "Delete public or private channels in bulk"
+  },
+  {
+    "method": "admin.conversations.bulkMove",
+    "url": "https://api.slack.com/methods/admin.conversations.bulkMove",
+    "description": "Move public or private channels in bulk."
+  },
+  {
+    "method": "admin.conversations.convertToPrivate",
+    "url": "https://api.slack.com/methods/admin.conversations.convertToPrivate",
+    "description": "Convert a public channel to a private channel."
+  },
+  {
+    "method": "admin.conversations.convertToPublic",
+    "url": "https://api.slack.com/methods/admin.conversations.convertToPublic",
+    "description": "Convert a private channel to a public channel."
+  },
+  {
+    "method": "admin.conversations.create",
+    "url": "https://api.slack.com/methods/admin.conversations.create",
+    "description": "Create a public or private channel-based conversation."
+  },
+  {
+    "method": "admin.conversations.createForObjects",
+    "url": "https://api.slack.com/methods/admin.conversations.createForObjects",
+    "description": "Create a Salesforce channel for the corresponding object provided."
+  },
+  {
+    "method": "admin.conversations.delete",
+    "url": "https://api.slack.com/methods/admin.conversations.delete",
+    "description": "Delete a public or private channel."
+  },
+  {
+    "method": "admin.conversations.disconnectShared",
+    "url": "https://api.slack.com/methods/admin.conversations.disconnectShared",
+    "description": "Disconnect a connected channel from one or more workspaces."
+  },
+  {
+    "method": "admin.conversations.getConversationPrefs",
+    "url": "https://api.slack.com/methods/admin.conversations.getConversationPrefs",
+    "description": "Get conversation preferences for a public or private channel."
+  },
+  {
+    "method": "admin.conversations.getCustomRetention",
+    "url": "https://api.slack.com/methods/admin.conversations.getCustomRetention",
+    "description": "This API endpoint can be used by any admin to get a conversation's retention policy."
+  },
+  {
+    "method": "admin.conversations.getTeams",
+    "url": "https://api.slack.com/methods/admin.conversations.getTeams",
+    "description": "Get all the workspaces a given public or private channel is connected to within this Enterprise org."
+  },
+  {
+    "method": "admin.conversations.invite",
+    "url": "https://api.slack.com/methods/admin.conversations.invite",
+    "description": "Invite a user to a public or private channel."
+  },
+  {
+    "method": "admin.conversations.linkObjects",
+    "url": "https://api.slack.com/methods/admin.conversations.linkObjects",
+    "description": "Link a Salesforce record to a channel"
+  },
+  {
+    "method": "admin.conversations.lookup",
+    "url": "https://api.slack.com/methods/admin.conversations.lookup",
+    "description": "Returns channels on the given team using the filters."
+  },
+  {
+    "method": "admin.conversations.removeCustomRetention",
+    "url": "https://api.slack.com/methods/admin.conversations.removeCustomRetention",
+    "description": "This API endpoint can be used by any admin to remove a conversation's retention policy."
+  },
+  {
+    "method": "admin.conversations.rename",
+    "url": "https://api.slack.com/methods/admin.conversations.rename",
+    "description": "Rename a public or private channel."
+  },
+  {
+    "method": "admin.conversations.search",
+    "url": "https://api.slack.com/methods/admin.conversations.search",
+    "description": "Search for public or private channels in an Enterprise organization."
+  },
+  {
+    "method": "admin.conversations.setConversationPrefs",
+    "url": "https://api.slack.com/methods/admin.conversations.setConversationPrefs",
+    "description": "Set the posting permissions for a public or private channel."
+  },
+  {
+    "method": "admin.conversations.setCustomRetention",
+    "url": "https://api.slack.com/methods/admin.conversations.setCustomRetention",
+    "description": "This API endpoint can be used by any admin to set a conversation's retention policy."
+  },
+  {
+    "method": "admin.conversations.setTeams",
+    "url": "https://api.slack.com/methods/admin.conversations.setTeams",
+    "description": "Set the workspaces in an Enterprise grid org that connect to a public or private channel."
+  },
+  {
+    "method": "admin.conversations.unarchive",
+    "url": "https://api.slack.com/methods/admin.conversations.unarchive",
+    "description": "Unarchive a public or private channel."
+  },
+  {
+    "method": "admin.conversations.unlinkObjects",
+    "url": "https://api.slack.com/methods/admin.conversations.unlinkObjects",
+    "description": "Unlink a Salesforce record from a channel"
+  },
+  {
+    "method": "admin.conversations.ekm.listOriginalConnectedChannelInfo",
+    "url": "https://api.slack.com/methods/admin.conversations.ekm.listOriginalConnectedChannelInfo",
+    "description": "List all disconnected channels—i.e., channels that were once connected to other workspaces and then disconnected—and the corresponding original channel IDs for key revocation with EKM."
+  },
+  {
+    "method": "admin.conversations.restrictAccess.addGroup",
+    "url": "https://api.slack.com/methods/admin.conversations.restrictAccess.addGroup",
+    "description": "Add an allowlist of IDP groups for accessing a channel"
+  },
+  {
+    "method": "admin.conversations.restrictAccess.listGroups",
+    "url": "https://api.slack.com/methods/admin.conversations.restrictAccess.listGroups",
+    "description": "List all IDP Groups linked to a channel"
+  },
+  {
+    "method": "admin.conversations.restrictAccess.removeGroup",
+    "url": "https://api.slack.com/methods/admin.conversations.restrictAccess.removeGroup",
+    "description": "Remove a linked IDP group linked from a private channel"
+  },
+  {
+    "method": "admin.emoji.add",
+    "url": "https://api.slack.com/methods/admin.emoji.add",
+    "description": "Add an emoji."
+  },
+  {
+    "method": "admin.emoji.addAlias",
+    "url": "https://api.slack.com/methods/admin.emoji.addAlias",
+    "description": "Add an emoji alias."
+  },
+  {
+    "method": "admin.emoji.list",
+    "url": "https://api.slack.com/methods/admin.emoji.list",
+    "description": "List emoji for an Enterprise Grid organization."
+  },
+  {
+    "method": "admin.emoji.remove",
+    "url": "https://api.slack.com/methods/admin.emoji.remove",
+    "description": "Remove an emoji across an Enterprise Grid organization"
+  },
+  {
+    "method": "admin.emoji.rename",
+    "url": "https://api.slack.com/methods/admin.emoji.rename",
+    "description": "Rename an emoji."
+  },
+  {
+    "method": "admin.functions.list",
+    "url": "https://api.slack.com/methods/admin.functions.list",
+    "description": "Look up functions by a set of apps"
+  },
+  {
+    "method": "admin.functions.permissions.lookup",
+    "url": "https://api.slack.com/methods/admin.functions.permissions.lookup",
+    "description": "Lookup the visibility of multiple Slack functions and include the users if it is limited to particular named entities."
+  },
+  {
+    "method": "admin.functions.permissions.set",
+    "url": "https://api.slack.com/methods/admin.functions.permissions.set",
+    "description": "Set the visibility of a Slack function and define the users or workspaces if it is set to named_entities"
+  },
+  {
+    "method": "admin.inviteRequests.approve",
+    "url": "https://api.slack.com/methods/admin.inviteRequests.approve",
+    "description": "Approve a workspace invite request."
+  },
+  {
+    "method": "admin.inviteRequests.deny",
+    "url": "https://api.slack.com/methods/admin.inviteRequests.deny",
+    "description": "Deny a workspace invite request."
+  },
+  {
+    "method": "admin.inviteRequests.list",
+    "url": "https://api.slack.com/methods/admin.inviteRequests.list",
+    "description": "List all pending workspace invite requests."
+  },
+  {
+    "method": "admin.inviteRequests.approved.list",
+    "url": "https://api.slack.com/methods/admin.inviteRequests.approved.list",
+    "description": "List all approved workspace invite requests."
+  },
+  {
+    "method": "admin.inviteRequests.denied.list",
+    "url": "https://api.slack.com/methods/admin.inviteRequests.denied.list",
+    "description": "List all denied workspace invite requests."
+  },
+  {
+    "method": "admin.roles.addAssignments",
+    "url": "https://api.slack.com/methods/admin.roles.addAssignments",
+    "description": "Adds members to the specified role with the specified scopes"
+  },
+  {
+    "method": "admin.roles.listAssignments",
+    "url": "https://api.slack.com/methods/admin.roles.listAssignments",
+    "description": "Lists assignments for all roles across entities. Options to scope results by any combination of roles or entities"
+  },
+  {
+    "method": "admin.roles.removeAssignments",
+    "url": "https://api.slack.com/methods/admin.roles.removeAssignments",
+    "description": "Removes a set of users from a role for the given scopes and entities"
+  },
+  {
+    "method": "admin.teams.admins.list",
+    "url": "https://api.slack.com/methods/admin.teams.admins.list",
+    "description": "List all of the admins on a given workspace."
+  },
+  {
+    "method": "admin.teams.create",
+    "url": "https://api.slack.com/methods/admin.teams.create",
+    "description": "Create an Enterprise team."
+  },
+  {
+    "method": "admin.teams.list",
+    "url": "https://api.slack.com/methods/admin.teams.list",
+    "description": "List all teams on an Enterprise organization"
+  },
+  {
+    "method": "admin.teams.owners.list",
+    "url": "https://api.slack.com/methods/admin.teams.owners.list",
+    "description": "List all of the owners on a given workspace."
+  },
+  {
+    "method": "admin.teams.settings.info",
+    "url": "https://api.slack.com/methods/admin.teams.settings.info",
+    "description": "Fetch information about settings in a workspace"
+  },
+  {
+    "method": "admin.teams.settings.setDefaultChannels",
+    "url": "https://api.slack.com/methods/admin.teams.settings.setDefaultChannels",
+    "description": "Set the default channels of a workspace."
+  },
+  {
+    "method": "admin.teams.settings.setDescription",
+    "url": "https://api.slack.com/methods/admin.teams.settings.setDescription",
+    "description": "Set the description of a given workspace."
+  },
+  {
+    "method": "admin.teams.settings.setDiscoverability",
+    "url": "https://api.slack.com/methods/admin.teams.settings.setDiscoverability",
+    "description": "An API method that allows admins to set the discoverability of a given workspace"
+  },
+  {
+    "method": "admin.teams.settings.setIcon",
+    "url": "https://api.slack.com/methods/admin.teams.settings.setIcon",
+    "description": "Sets the icon of a workspace."
+  },
+  {
+    "method": "admin.teams.settings.setName",
+    "url": "https://api.slack.com/methods/admin.teams.settings.setName",
+    "description": "Set the name of a given workspace."
+  },
+  {
+    "method": "admin.usergroups.addChannels",
+    "url": "https://api.slack.com/methods/admin.usergroups.addChannels",
+    "description": "Add up to one hundred default channels to an IDP group."
+  },
+  {
+    "method": "admin.usergroups.addTeams",
+    "url": "https://api.slack.com/methods/admin.usergroups.addTeams",
+    "description": "Associate one or more default workspaces with an organization-wide IDP group."
+  },
+  {
+    "method": "admin.usergroups.listChannels",
+    "url": "https://api.slack.com/methods/admin.usergroups.listChannels",
+    "description": "List the channels linked to an org-level IDP group (user group)."
+  },
+  {
+    "method": "admin.usergroups.removeChannels",
+    "url": "https://api.slack.com/methods/admin.usergroups.removeChannels",
+    "description": "Remove one or more default channels from an org-level IDP group (user group)."
+  },
+  {
+    "method": "admin.users.assign",
+    "url": "https://api.slack.com/methods/admin.users.assign",
+    "description": "Add an Enterprise user to a workspace."
+  },
+  {
+    "method": "admin.users.invite",
+    "url": "https://api.slack.com/methods/admin.users.invite",
+    "description": "Invite a user to a workspace."
+  },
+  {
+    "method": "admin.users.list",
+    "url": "https://api.slack.com/methods/admin.users.list",
+    "description": "List users on a workspace"
+  },
+  {
+    "method": "admin.users.remove",
+    "url": "https://api.slack.com/methods/admin.users.remove",
+    "description": "Remove a user from a workspace."
+  },
+  {
+    "method": "admin.users.setAdmin",
+    "url": "https://api.slack.com/methods/admin.users.setAdmin",
+    "description": "Set an existing regular user or owner to be a workspace admin."
+  },
+  {
+    "method": "admin.users.setExpiration",
+    "url": "https://api.slack.com/methods/admin.users.setExpiration",
+    "description": "Set an expiration for a guest user"
+  },
+  {
+    "method": "admin.users.setOwner",
+    "url": "https://api.slack.com/methods/admin.users.setOwner",
+    "description": "Set an existing regular user or admin to be a workspace owner."
+  },
+  {
+    "method": "admin.users.setRegular",
+    "url": "https://api.slack.com/methods/admin.users.setRegular",
+    "description": "Set an existing guest user, admin user, or owner to be a regular user."
+  },
+  {
+    "method": "admin.users.session.clearSettings",
+    "url": "https://api.slack.com/methods/admin.users.session.clearSettings",
+    "description": "Clear user-specific session settings—the session duration and what happens when the client closes—for a list of users."
+  },
+  {
+    "method": "admin.users.session.getSettings",
+    "url": "https://api.slack.com/methods/admin.users.session.getSettings",
+    "description": "Get user-specific session settings—the session duration and what happens when the client closes—given a list of users."
+  },
+  {
+    "method": "admin.users.session.invalidate",
+    "url": "https://api.slack.com/methods/admin.users.session.invalidate",
+    "description": "Revoke a single session for a user. The user will be forced to login to Slack."
+  },
+  {
+    "method": "admin.users.session.list",
+    "url": "https://api.slack.com/methods/admin.users.session.list",
+    "description": "List active user sessions for an organization"
+  },
+  {
+    "method": "admin.users.session.reset",
+    "url": "https://api.slack.com/methods/admin.users.session.reset",
+    "description": "Wipes all valid sessions on all devices for a given user"
+  },
+  {
+    "method": "admin.users.session.resetBulk",
+    "url": "https://api.slack.com/methods/admin.users.session.resetBulk",
+    "description": "Enqueues an asynchronous job to wipe all valid sessions on all devices for a given list of users"
+  },
+  {
+    "method": "admin.users.session.setSettings",
+    "url": "https://api.slack.com/methods/admin.users.session.setSettings",
+    "description": "Configure the user-level session settings—the session duration and what happens when the client closes—for one or more users."
+  },
+  {
+    "method": "admin.users.unsupportedVersions.export",
+    "url": "https://api.slack.com/methods/admin.users.unsupportedVersions.export",
+    "description": "Ask Slackbot to send you an export listing all workspace members using unsupported software, presented as a zipped CSV file."
+  },
+  {
+    "method": "admin.workflows.collaborators.add",
+    "url": "https://api.slack.com/methods/admin.workflows.collaborators.add",
+    "description": "Add collaborators to workflows within the team or enterprise"
+  },
+  {
+    "method": "admin.workflows.collaborators.remove",
+    "url": "https://api.slack.com/methods/admin.workflows.collaborators.remove",
+    "description": "Remove collaborators from workflows within the team or enterprise"
+  },
+  {
+    "method": "admin.workflows.permissions.lookup",
+    "url": "https://api.slack.com/methods/admin.workflows.permissions.lookup",
+    "description": "Look up the permissions for a set of workflows"
+  },
+  {
+    "method": "admin.workflows.search",
+    "url": "https://api.slack.com/methods/admin.workflows.search",
+    "description": "Search workflows within the team or enterprise"
+  },
+  {
+    "method": "admin.workflows.unpublish",
+    "url": "https://api.slack.com/methods/admin.workflows.unpublish",
+    "description": "Unpublish workflows within the team or enterprise"
+  },
+  {
+    "method": "admin.workflows.triggers.types.permissions.lookup",
+    "url": "https://api.slack.com/methods/admin.workflows.triggers.types.permissions.lookup",
+    "description": "list the permissions for using each trigger type"
+  },
+  {
+    "method": "admin.workflows.triggers.types.permissions.set",
+    "url": "https://api.slack.com/methods/admin.workflows.triggers.types.permissions.set",
+    "description": "Set the permissions for using a trigger type"
+  },
+  {
+    "method": "api.test",
+    "url": "https://api.slack.com/methods/api.test",
+    "description": "Checks API calling code."
+  },
+  {
+    "method": "apps.activities.list",
+    "url": "https://api.slack.com/methods/apps.activities.list",
+    "description": "Get logs for a specified app"
+  },
+  {
+    "method": "apps.auth.external.delete",
+    "url": "https://api.slack.com/methods/apps.auth.external.delete",
+    "description": "Delete external auth tokens only on the Slack side"
+  },
+  {
+    "method": "apps.auth.external.get",
+    "url": "https://api.slack.com/methods/apps.auth.external.get",
+    "description": "Get the access token for the provided token ID"
+  },
+  {
+    "method": "apps.connections.open",
+    "url": "https://api.slack.com/methods/apps.connections.open",
+    "description": "Generate a temporary Socket Mode WebSocket URL that your app can connect to in order to receive events and interactive payloads over."
+  },
+  {
+    "method": "apps.datastore.bulkDelete",
+    "url": "https://api.slack.com/methods/apps.datastore.bulkDelete",
+    "description": "Delete items from a datastore in bulk"
+  },
+  {
+    "method": "apps.datastore.bulkGet",
+    "url": "https://api.slack.com/methods/apps.datastore.bulkGet",
+    "description": "Get items from a datastore in bulk"
+  },
+  {
+    "method": "apps.datastore.bulkPut",
+    "url": "https://api.slack.com/methods/apps.datastore.bulkPut",
+    "description": "Creates or replaces existing items in bulk"
+  },
+  {
+    "method": "apps.datastore.count",
+    "url": "https://api.slack.com/methods/apps.datastore.count",
+    "description": "Count the number of items in a datastore that match a query"
+  },
+  {
+    "method": "apps.datastore.delete",
+    "url": "https://api.slack.com/methods/apps.datastore.delete",
+    "description": "Delete an item from a datastore"
+  },
+  {
+    "method": "apps.datastore.get",
+    "url": "https://api.slack.com/methods/apps.datastore.get",
+    "description": "Get an item from a datastore"
+  },
+  {
+    "method": "apps.datastore.put",
+    "url": "https://api.slack.com/methods/apps.datastore.put",
+    "description": "Creates a new item, or replaces an old item with a new item."
+  },
+  {
+    "method": "apps.datastore.query",
+    "url": "https://api.slack.com/methods/apps.datastore.query",
+    "description": "Query a datastore for items"
+  },
+  {
+    "method": "apps.datastore.update",
+    "url": "https://api.slack.com/methods/apps.datastore.update",
+    "description": "Edits an existing item's attributes, or adds a new item if it does not already exist."
+  },
+  {
+    "method": "apps.event.authorizations.list",
+    "url": "https://api.slack.com/methods/apps.event.authorizations.list",
+    "description": "Get a list of authorizations for the given event context. Each authorization represents an app installation that the event is visible to."
+  },
+  {
+    "method": "apps.manifest.create",
+    "url": "https://api.slack.com/methods/apps.manifest.create",
+    "description": "Create an app from an app manifest."
+  },
+  {
+    "method": "apps.manifest.delete",
+    "url": "https://api.slack.com/methods/apps.manifest.delete",
+    "description": "Permanently deletes an app created through app manifests"
+  },
+  {
+    "method": "apps.manifest.export",
+    "url": "https://api.slack.com/methods/apps.manifest.export",
+    "description": "Export an app manifest from an existing app"
+  },
+  {
+    "method": "apps.manifest.update",
+    "url": "https://api.slack.com/methods/apps.manifest.update",
+    "description": "Update an app from an app manifest"
+  },
+  {
+    "method": "apps.manifest.validate",
+    "url": "https://api.slack.com/methods/apps.manifest.validate",
+    "description": "Validate an app manifest"
+  },
+  {
+    "method": "apps.uninstall",
+    "url": "https://api.slack.com/methods/apps.uninstall",
+    "description": "Uninstalls your app from a workspace."
+  },
+  {
+    "method": "assistant.search.context",
+    "url": "https://api.slack.com/methods/assistant.search.context",
+    "description": "Searches messages across your Slack organization—perfect for broad, specific, and real-time data retrieval."
+  },
+  {
+    "method": "assistant.threads.setStatus",
+    "url": "https://api.slack.com/methods/assistant.threads.setStatus",
+    "description": "Set the status for an AI assistant thread."
+  },
+  {
+    "method": "assistant.threads.setSuggestedPrompts",
+    "url": "https://api.slack.com/methods/assistant.threads.setSuggestedPrompts",
+    "description": "Set suggested prompts for the given assistant thread"
+  },
+  {
+    "method": "assistant.threads.setTitle",
+    "url": "https://api.slack.com/methods/assistant.threads.setTitle",
+    "description": "Set the title for the given assistant thread"
+  },
+  {
+    "method": "auth.revoke",
+    "url": "https://api.slack.com/methods/auth.revoke",
+    "description": "Revokes a token."
+  },
+  {
+    "method": "auth.test",
+    "url": "https://api.slack.com/methods/auth.test",
+    "description": "Checks authentication & identity."
+  },
+  {
+    "method": "auth.teams.list",
+    "url": "https://api.slack.com/methods/auth.teams.list",
+    "description": "Obtain a full list of workspaces your org-wide app has been approved for."
+  },
+  {
+    "method": "bookmarks.add",
+    "url": "https://api.slack.com/methods/bookmarks.add",
+    "description": "Add bookmark to a channel."
+  },
+  {
+    "method": "bookmarks.edit",
+    "url": "https://api.slack.com/methods/bookmarks.edit",
+    "description": "Edit bookmark."
+  },
+  {
+    "method": "bookmarks.list",
+    "url": "https://api.slack.com/methods/bookmarks.list",
+    "description": "List bookmark for the channel."
+  },
+  {
+    "method": "bookmarks.remove",
+    "url": "https://api.slack.com/methods/bookmarks.remove",
+    "description": "Remove bookmark from the channel."
+  },
+  {
+    "method": "bots.info",
+    "url": "https://api.slack.com/methods/bots.info",
+    "description": "Gets information about a bot user."
+  },
+  {
+    "method": "calls.add",
+    "url": "https://api.slack.com/methods/calls.add",
+    "description": "Registers a new Call."
+  },
+  {
+    "method": "calls.end",
+    "url": "https://api.slack.com/methods/calls.end",
+    "description": "Ends a Call."
+  },
+  {
+    "method": "calls.info",
+    "url": "https://api.slack.com/methods/calls.info",
+    "description": "Returns information about a Call."
+  },
+  {
+    "method": "calls.update",
+    "url": "https://api.slack.com/methods/calls.update",
+    "description": "Updates information about a Call."
+  },
+  {
+    "method": "calls.participants.add",
+    "url": "https://api.slack.com/methods/calls.participants.add",
+    "description": "Registers new participants added to a Call."
+  },
+  {
+    "method": "calls.participants.remove",
+    "url": "https://api.slack.com/methods/calls.participants.remove",
+    "description": "Registers participants removed from a Call."
+  },
+  {
+    "method": "canvases.access.delete",
+    "url": "https://api.slack.com/methods/canvases.access.delete",
+    "description": "Remove access to a canvas for specified entities"
+  },
+  {
+    "method": "canvases.access.set",
+    "url": "https://api.slack.com/methods/canvases.access.set",
+    "description": "Sets the access level to a canvas for specified entities"
+  },
+  {
+    "method": "canvases.create",
+    "url": "https://api.slack.com/methods/canvases.create",
+    "description": "Create canvas for a user"
+  },
+  {
+    "method": "canvases.delete",
+    "url": "https://api.slack.com/methods/canvases.delete",
+    "description": "Deletes a canvas"
+  },
+  {
+    "method": "canvases.edit",
+    "url": "https://api.slack.com/methods/canvases.edit",
+    "description": "Update an existing canvas"
+  },
+  {
+    "method": "canvases.sections.lookup",
+    "url": "https://api.slack.com/methods/canvases.sections.lookup",
+    "description": "Find sections matching the provided criteria"
+  },
+  {
+    "method": "channels.mark",
+    "url": "https://api.slack.com/methods/channels.mark",
+    "description": "Sets the read cursor in a channel."
+  },
+  {
+    "method": "chat.delete",
+    "url": "https://api.slack.com/methods/chat.delete",
+    "description": "Deletes a message."
+  },
+  {
+    "method": "chat.deleteScheduledMessage",
+    "url": "https://api.slack.com/methods/chat.deleteScheduledMessage",
+    "description": "Deletes a pending scheduled message from the queue."
+  },
+  {
+    "method": "chat.getPermalink",
+    "url": "https://api.slack.com/methods/chat.getPermalink",
+    "description": "Retrieve a permalink URL for a specific extant message"
+  },
+  {
+    "method": "chat.meMessage",
+    "url": "https://api.slack.com/methods/chat.meMessage",
+    "description": "Share a me message into a channel."
+  },
+  {
+    "method": "chat.postEphemeral",
+    "url": "https://api.slack.com/methods/chat.postEphemeral",
+    "description": "Sends an ephemeral message to a user in a channel."
+  },
+  {
+    "method": "chat.postMessage",
+    "url": "https://api.slack.com/methods/chat.postMessage",
+    "description": "Sends a message to a channel."
+  },
+  {
+    "method": "chat.scheduleMessage",
+    "url": "https://api.slack.com/methods/chat.scheduleMessage",
+    "description": "Schedules a message to be sent to a channel."
+  },
+  {
+    "method": "chat.unfurl",
+    "url": "https://api.slack.com/methods/chat.unfurl",
+    "description": "Provide custom unfurl behavior for user-posted URLs"
+  },
+  {
+    "method": "chat.update",
+    "url": "https://api.slack.com/methods/chat.update",
+    "description": "Updates a message."
+  },
+  {
+    "method": "chat.scheduledMessages.list",
+    "url": "https://api.slack.com/methods/chat.scheduledMessages.list",
+    "description": "Returns a list of scheduled messages."
+  },
+  {
+    "method": "conversations.acceptSharedInvite",
+    "url": "https://api.slack.com/methods/conversations.acceptSharedInvite",
+    "description": "Accepts an invitation to a Slack Connect channel."
+  },
+  {
+    "method": "conversations.approveSharedInvite",
+    "url": "https://api.slack.com/methods/conversations.approveSharedInvite",
+    "description": "Approves an invitation to a Slack Connect channel"
+  },
+  {
+    "method": "conversations.archive",
+    "url": "https://api.slack.com/methods/conversations.archive",
+    "description": "Archives a conversation."
+  },
+  {
+    "method": "conversations.close",
+    "url": "https://api.slack.com/methods/conversations.close",
+    "description": "Closes a direct message or multi-person direct message."
+  },
+  {
+    "method": "conversations.create",
+    "url": "https://api.slack.com/methods/conversations.create",
+    "description": "Initiates a public or private channel-based conversation"
+  },
+  {
+    "method": "conversations.declineSharedInvite",
+    "url": "https://api.slack.com/methods/conversations.declineSharedInvite",
+    "description": "Declines a Slack Connect channel invite."
+  },
+  {
+    "method": "conversations.history",
+    "url": "https://api.slack.com/methods/conversations.history",
+    "description": "Fetches a conversation's history of messages and events."
+  },
+  {
+    "method": "conversations.info",
+    "url": "https://api.slack.com/methods/conversations.info",
+    "description": "Retrieve information about a conversation."
+  },
+  {
+    "method": "conversations.invite",
+    "url": "https://api.slack.com/methods/conversations.invite",
+    "description": "Invites users to a channel."
+  },
+  {
+    "method": "conversations.inviteShared",
+    "url": "https://api.slack.com/methods/conversations.inviteShared",
+    "description": "Sends an invitation to a Slack Connect channel"
+  },
+  {
+    "method": "conversations.join",
+    "url": "https://api.slack.com/methods/conversations.join",
+    "description": "Joins an existing conversation."
+  },
+  {
+    "method": "conversations.kick",
+    "url": "https://api.slack.com/methods/conversations.kick",
+    "description": "Removes a user from a conversation."
+  },
+  {
+    "method": "conversations.leave",
+    "url": "https://api.slack.com/methods/conversations.leave",
+    "description": "Leaves a conversation."
+  },
+  {
+    "method": "conversations.list",
+    "url": "https://api.slack.com/methods/conversations.list",
+    "description": "Lists all channels in a Slack team."
+  },
+  {
+    "method": "conversations.listConnectInvites",
+    "url": "https://api.slack.com/methods/conversations.listConnectInvites",
+    "description": "Lists shared channel invites that have been generated or received but have not been approved by all parties"
+  },
+  {
+    "method": "conversations.mark",
+    "url": "https://api.slack.com/methods/conversations.mark",
+    "description": "Sets the read cursor in a channel."
+  },
+  {
+    "method": "conversations.members",
+    "url": "https://api.slack.com/methods/conversations.members",
+    "description": "Retrieve members of a conversation."
+  },
+  {
+    "method": "conversations.open",
+    "url": "https://api.slack.com/methods/conversations.open",
+    "description": "Opens or resumes a direct message or multi-person direct message."
+  },
+  {
+    "method": "conversations.rename",
+    "url": "https://api.slack.com/methods/conversations.rename",
+    "description": "Renames a conversation."
+  },
+  {
+    "method": "conversations.replies",
+    "url": "https://api.slack.com/methods/conversations.replies",
+    "description": "Retrieve a thread of messages posted to a conversation"
+  },
+  {
+    "method": "conversations.setPurpose",
+    "url": "https://api.slack.com/methods/conversations.setPurpose",
+    "description": "Sets the channel description."
+  },
+  {
+    "method": "conversations.setTopic",
+    "url": "https://api.slack.com/methods/conversations.setTopic",
+    "description": "Sets the topic for a conversation."
+  },
+  {
+    "method": "conversations.unarchive",
+    "url": "https://api.slack.com/methods/conversations.unarchive",
+    "description": "Reverses conversation archival."
+  },
+  {
+    "method": "conversations.canvases.create",
+    "url": "https://api.slack.com/methods/conversations.canvases.create",
+    "description": "Create a channel canvas for a channel"
+  },
+  {
+    "method": "conversations.externalInvitePermissions.set",
+    "url": "https://api.slack.com/methods/conversations.externalInvitePermissions.set",
+    "description": "Upgrade or downgrade Slack Connect channel permissions between 'can post only' and 'can post and invite'."
+  },
+  {
+    "method": "conversations.requestSharedInvite.approve",
+    "url": "https://api.slack.com/methods/conversations.requestSharedInvite.approve",
+    "description": "Approves a request to add an external user to a channel and sends them a Slack Connect invite"
+  },
+  {
+    "method": "conversations.requestSharedInvite.deny",
+    "url": "https://api.slack.com/methods/conversations.requestSharedInvite.deny",
+    "description": "Denies a request to invite an external user to a channel"
+  },
+  {
+    "method": "conversations.requestSharedInvite.list",
+    "url": "https://api.slack.com/methods/conversations.requestSharedInvite.list",
+    "description": "Lists requests to add external users to channels with ability to filter."
+  },
+  {
+    "method": "dialog.open",
+    "url": "https://api.slack.com/methods/dialog.open",
+    "description": "Open a dialog with a user"
+  },
+  {
+    "method": "dnd.endDnd",
+    "url": "https://api.slack.com/methods/dnd.endDnd",
+    "description": "Ends the current user's Do Not Disturb session immediately."
+  },
+  {
+    "method": "dnd.endSnooze",
+    "url": "https://api.slack.com/methods/dnd.endSnooze",
+    "description": "Ends the current user's snooze mode immediately."
+  },
+  {
+    "method": "dnd.info",
+    "url": "https://api.slack.com/methods/dnd.info",
+    "description": "Retrieves a user's current Do Not Disturb status."
+  },
+  {
+    "method": "dnd.setSnooze",
+    "url": "https://api.slack.com/methods/dnd.setSnooze",
+    "description": "Turns on Do Not Disturb mode for the current user, or changes its duration."
+  },
+  {
+    "method": "dnd.teamInfo",
+    "url": "https://api.slack.com/methods/dnd.teamInfo",
+    "description": "Retrieves the Do Not Disturb status for up to 50 users on a team."
+  },
+  {
+    "method": "emoji.list",
+    "url": "https://api.slack.com/methods/emoji.list",
+    "description": "Lists custom emoji for a team."
+  },
+  {
+    "method": "files.comments.delete",
+    "url": "https://api.slack.com/methods/files.comments.delete",
+    "description": "Deletes an existing comment on a file."
+  },
+  {
+    "method": "files.completeUploadExternal",
+    "url": "https://api.slack.com/methods/files.completeUploadExternal",
+    "description": "Finishes an upload started with files.getUploadURLExternal"
+  },
+  {
+    "method": "files.delete",
+    "url": "https://api.slack.com/methods/files.delete",
+    "description": "Deletes a file."
+  },
+  {
+    "method": "files.getUploadURLExternal",
+    "url": "https://api.slack.com/methods/files.getUploadURLExternal",
+    "description": "Gets a URL for an edge external file upload"
+  },
+  {
+    "method": "files.info",
+    "url": "https://api.slack.com/methods/files.info",
+    "description": "Gets information about a file."
+  },
+  {
+    "method": "files.list",
+    "url": "https://api.slack.com/methods/files.list",
+    "description": "List for a team, in a channel, or from a user with applied filters."
+  },
+  {
+    "method": "files.revokePublicURL",
+    "url": "https://api.slack.com/methods/files.revokePublicURL",
+    "description": "Revokes public/external sharing access for a file"
+  },
+  {
+    "method": "files.sharedPublicURL",
+    "url": "https://api.slack.com/methods/files.sharedPublicURL",
+    "description": "Enables a file for public/external sharing."
+  },
+  {
+    "method": "files.upload",
+    "url": "https://api.slack.com/methods/files.upload",
+    "description": "Uploads or creates a file."
+  },
+  {
+    "method": "files.remote.add",
+    "url": "https://api.slack.com/methods/files.remote.add",
+    "description": "Adds a file from a remote service"
+  },
+  {
+    "method": "files.remote.info",
+    "url": "https://api.slack.com/methods/files.remote.info",
+    "description": "Retrieve information about a remote file added to Slack"
+  },
+  {
+    "method": "files.remote.list",
+    "url": "https://api.slack.com/methods/files.remote.list",
+    "description": "Retrieve information about a remote file added to Slack"
+  },
+  {
+    "method": "files.remote.remove",
+    "url": "https://api.slack.com/methods/files.remote.remove",
+    "description": "Remove a remote file."
+  },
+  {
+    "method": "files.remote.share",
+    "url": "https://api.slack.com/methods/files.remote.share",
+    "description": "Share a remote file into a channel."
+  },
+  {
+    "method": "files.remote.update",
+    "url": "https://api.slack.com/methods/files.remote.update",
+    "description": "Updates an existing remote file."
+  },
+  {
+    "method": "functions.completeError",
+    "url": "https://api.slack.com/methods/functions.completeError",
+    "description": "Signal that a function failed to complete"
+  },
+  {
+    "method": "functions.completeSuccess",
+    "url": "https://api.slack.com/methods/functions.completeSuccess",
+    "description": "Signal the successful completion of a function"
+  },
+  {
+    "method": "functions.distributions.permissions.add",
+    "url": "https://api.slack.com/methods/functions.distributions.permissions.add",
+    "description": "Grant users access to a custom slack function if its permission_type is set to named_entities"
+  },
+  {
+    "method": "functions.distributions.permissions.list",
+    "url": "https://api.slack.com/methods/functions.distributions.permissions.list",
+    "description": "List the access type of a custom slack function and include the users or team or org ids with access if its permission_type is set to named_entities"
+  },
+  {
+    "method": "functions.distributions.permissions.remove",
+    "url": "https://api.slack.com/methods/functions.distributions.permissions.remove",
+    "description": "Revoke user access to a custom slack function if permission_type set to named_entities"
+  },
+  {
+    "method": "functions.distributions.permissions.set",
+    "url": "https://api.slack.com/methods/functions.distributions.permissions.set",
+    "description": "Set the access type of a custom slack function and define the users or team or org ids to be granted access if permission_type is set to named_entities"
+  },
+  {
+    "method": "functions.workflows.steps.list",
+    "url": "https://api.slack.com/methods/functions.workflows.steps.list",
+    "description": "List the steps of a specific function of a workflow's versions"
+  },
+  {
+    "method": "functions.workflows.steps.responses.export",
+    "url": "https://api.slack.com/methods/functions.workflows.steps.responses.export",
+    "description": "Download form responses of a workflow"
+  },
+  {
+    "method": "groups.mark",
+    "url": "https://api.slack.com/methods/groups.mark",
+    "description": "Sets the read cursor in a private channel."
+  },
+  {
+    "method": "migration.exchange",
+    "url": "https://api.slack.com/methods/migration.exchange",
+    "description": "For Enterprise Grid workspaces, map local user IDs to global user IDs"
+  },
+  {
+    "method": "oauth.access",
+    "url": "https://api.slack.com/methods/oauth.access",
+    "description": "Exchanges a temporary OAuth verifier code for an access token."
+  },
+  {
+    "method": "oauth.v2.access",
+    "url": "https://api.slack.com/methods/oauth.v2.access",
+    "description": "Exchanges a temporary OAuth verifier code for an access token."
+  },
+  {
+    "method": "oauth.v2.exchange",
+    "url": "https://api.slack.com/methods/oauth.v2.exchange",
+    "description": "Exchanges a legacy access token for a new expiring access token and refresh token"
+  },
+  {
+    "method": "openid.connect.token",
+    "url": "https://api.slack.com/methods/openid.connect.token",
+    "description": "Exchanges a temporary OAuth verifier code for an access token for Sign in with Slack."
+  },
+  {
+    "method": "openid.connect.userInfo",
+    "url": "https://api.slack.com/methods/openid.connect.userInfo",
+    "description": "Get the identity of a user who has authorized Sign in with Slack."
+  },
+  {
+    "method": "pins.add",
+    "url": "https://api.slack.com/methods/pins.add",
+    "description": "Pins an item to a channel."
+  },
+  {
+    "method": "pins.list",
+    "url": "https://api.slack.com/methods/pins.list",
+    "description": "Lists items pinned to a channel."
+  },
+  {
+    "method": "pins.remove",
+    "url": "https://api.slack.com/methods/pins.remove",
+    "description": "Un-pins an item from a channel."
+  },
+  {
+    "method": "reactions.add",
+    "url": "https://api.slack.com/methods/reactions.add",
+    "description": "Adds a reaction to an item."
+  },
+  {
+    "method": "reactions.get",
+    "url": "https://api.slack.com/methods/reactions.get",
+    "description": "Gets reactions for an item."
+  },
+  {
+    "method": "reactions.list",
+    "url": "https://api.slack.com/methods/reactions.list",
+    "description": "Lists reactions made by a user."
+  },
+  {
+    "method": "reactions.remove",
+    "url": "https://api.slack.com/methods/reactions.remove",
+    "description": "Removes a reaction from an item."
+  },
+  {
+    "method": "reminders.add",
+    "url": "https://api.slack.com/methods/reminders.add",
+    "description": "Creates a reminder."
+  },
+  {
+    "method": "reminders.complete",
+    "url": "https://api.slack.com/methods/reminders.complete",
+    "description": "Marks a reminder as complete."
+  },
+  {
+    "method": "reminders.delete",
+    "url": "https://api.slack.com/methods/reminders.delete",
+    "description": "Deletes a reminder."
+  },
+  {
+    "method": "reminders.info",
+    "url": "https://api.slack.com/methods/reminders.info",
+    "description": "Gets information about a reminder."
+  },
+  {
+    "method": "reminders.list",
+    "url": "https://api.slack.com/methods/reminders.list",
+    "description": "Lists all reminders created by or for a given user."
+  },
+  {
+    "method": "rtm.connect",
+    "url": "https://api.slack.com/methods/rtm.connect",
+    "description": "Starts a Real Time Messaging session."
+  },
+  {
+    "method": "rtm.start",
+    "url": "https://api.slack.com/methods/rtm.start",
+    "description": "Deprecated: Starts a Real Time Messaging session. Use rtm.connect instead."
+  },
+  {
+    "method": "search.all",
+    "url": "https://api.slack.com/methods/search.all",
+    "description": "Searches for messages and files matching a query."
+  },
+  {
+    "method": "search.files",
+    "url": "https://api.slack.com/methods/search.files",
+    "description": "Searches for files matching a query."
+  },
+  {
+    "method": "search.messages",
+    "url": "https://api.slack.com/methods/search.messages",
+    "description": "Searches for messages matching a query."
+  },
+  {
+    "method": "slackLists.items.delete",
+    "url": "https://api.slack.com/methods/slackLists.items.delete",
+    "description": "Deletes an item from an existing list."
+  },
+  {
+    "method": "slackLists.items.deleteMultiple",
+    "url": "https://api.slack.com/methods/slackLists.items.deleteMultiple",
+    "description": "Deletes multiple items from an existing list."
+  },
+  {
+    "method": "slackLists.items.list",
+    "url": "https://api.slack.com/methods/slackLists.items.list",
+    "description": "Get records from a list"
+  },
+  {
+    "method": "stars.add",
+    "url": "https://api.slack.com/methods/stars.add",
+    "description": "Save an item for later. Formerly known as adding a star."
+  },
+  {
+    "method": "stars.list",
+    "url": "https://api.slack.com/methods/stars.list",
+    "description": "Listed a user's saved items, formerly known as stars."
+  },
+  {
+    "method": "stars.remove",
+    "url": "https://api.slack.com/methods/stars.remove",
+    "description": "Removes a saved item (star) from an item."
+  },
+  {
+    "method": "team.accessLogs",
+    "url": "https://api.slack.com/methods/team.accessLogs",
+    "description": "Gets the access logs for the current team."
+  },
+  {
+    "method": "team.billableInfo",
+    "url": "https://api.slack.com/methods/team.billableInfo",
+    "description": "Gets billable users information for the current team."
+  },
+  {
+    "method": "team.info",
+    "url": "https://api.slack.com/methods/team.info",
+    "description": "Gets information about the current team."
+  },
+  {
+    "method": "team.integrationLogs",
+    "url": "https://api.slack.com/methods/team.integrationLogs",
+    "description": "Gets the integration logs for the current team."
+  },
+  {
+    "method": "team.billing.info",
+    "url": "https://api.slack.com/methods/team.billing.info",
+    "description": "Reads a workspace's billing plan information."
+  },
+  {
+    "method": "team.externalTeams.disconnect",
+    "url": "https://api.slack.com/methods/team.externalTeams.disconnect",
+    "description": "Disconnect an external organization."
+  },
+  {
+    "method": "team.externalTeams.list",
+    "url": "https://api.slack.com/methods/team.externalTeams.list",
+    "description": "Returns a list of all the external teams connected and details about the connection."
+  },
+  {
+    "method": "team.preferences.list",
+    "url": "https://api.slack.com/methods/team.preferences.list",
+    "description": "Retrieve a list of a workspace's team preferences."
+  },
+  {
+    "method": "team.profile.get",
+    "url": "https://api.slack.com/methods/team.profile.get",
+    "description": "Retrieve a team's profile."
+  },
+  {
+    "method": "tooling.tokens.rotate",
+    "url": "https://api.slack.com/methods/tooling.tokens.rotate",
+    "description": "Exchanges a refresh token for a new app configuration token."
+  },
+  {
+    "method": "usergroups.create",
+    "url": "https://api.slack.com/methods/usergroups.create",
+    "description": "Create a User Group."
+  },
+  {
+    "method": "usergroups.disable",
+    "url": "https://api.slack.com/methods/usergroups.disable",
+    "description": "Disable an existing User Group."
+  },
+  {
+    "method": "usergroups.enable",
+    "url": "https://api.slack.com/methods/usergroups.enable",
+    "description": "Enable a User Group."
+  },
+  {
+    "method": "usergroups.list",
+    "url": "https://api.slack.com/methods/usergroups.list",
+    "description": "List all User Groups for a team."
+  },
+  {
+    "method": "usergroups.update",
+    "url": "https://api.slack.com/methods/usergroups.update",
+    "description": "Update an existing User Group."
+  },
+  {
+    "method": "usergroups.users.list",
+    "url": "https://api.slack.com/methods/usergroups.users.list",
+    "description": "List all users in a User Group."
+  },
+  {
+    "method": "usergroups.users.update",
+    "url": "https://api.slack.com/methods/usergroups.users.update",
+    "description": "Update the list of users for a user group."
+  },
+  {
+    "method": "users.conversations",
+    "url": "https://api.slack.com/methods/users.conversations",
+    "description": "List conversations the calling user may access."
+  },
+  {
+    "method": "users.deletePhoto",
+    "url": "https://api.slack.com/methods/users.deletePhoto",
+    "description": "Delete the user profile photo"
+  },
+  {
+    "method": "users.getPresence",
+    "url": "https://api.slack.com/methods/users.getPresence",
+    "description": "Gets user presence information."
+  },
+  {
+    "method": "users.identity",
+    "url": "https://api.slack.com/methods/users.identity",
+    "description": "Get a user's identity."
+  },
+  {
+    "method": "users.info",
+    "url": "https://api.slack.com/methods/users.info",
+    "description": "Gets information about a user."
+  },
+  {
+    "method": "users.list",
+    "url": "https://api.slack.com/methods/users.list",
+    "description": "Lists all users in a Slack team."
+  },
+  {
+    "method": "users.lookupByEmail",
+    "url": "https://api.slack.com/methods/users.lookupByEmail",
+    "description": "Find a user with an email address."
+  },
+  {
+    "method": "users.setActive",
+    "url": "https://api.slack.com/methods/users.setActive",
+    "description": "Marked a user as active. Deprecated and non-functional."
+  },
+  {
+    "method": "users.setPhoto",
+    "url": "https://api.slack.com/methods/users.setPhoto",
+    "description": "Set the user profile photo"
+  },
+  {
+    "method": "users.setPresence",
+    "url": "https://api.slack.com/methods/users.setPresence",
+    "description": "Manually sets user presence."
+  },
+  {
+    "method": "users.discoverableContacts.lookup",
+    "url": "https://api.slack.com/methods/users.discoverableContacts.lookup",
+    "description": "Look up an email address to see if someone is discoverable on Slack"
+  },
+  {
+    "method": "users.profile.get",
+    "url": "https://api.slack.com/methods/users.profile.get",
+    "description": "Retrieve a user's profile information, including their custom status."
+  },
+  {
+    "method": "users.profile.set",
+    "url": "https://api.slack.com/methods/users.profile.set",
+    "description": "Set a user's profile information, including custom status."
+  },
+  {
+    "method": "views.open",
+    "url": "https://api.slack.com/methods/views.open",
+    "description": "Open a view for a user."
+  },
+  {
+    "method": "views.publish",
+    "url": "https://api.slack.com/methods/views.publish",
+    "description": "Publish a static view for a User."
+  },
+  {
+    "method": "views.push",
+    "url": "https://api.slack.com/methods/views.push",
+    "description": "Push a view onto the stack of a root view."
+  },
+  {
+    "method": "views.update",
+    "url": "https://api.slack.com/methods/views.update",
+    "description": "Update an existing view."
+  },
+  {
+    "method": "workflows.featured.add",
+    "url": "https://api.slack.com/methods/workflows.featured.add",
+    "description": "Add featured workflows to a channel."
+  },
+  {
+    "method": "workflows.featured.list",
+    "url": "https://api.slack.com/methods/workflows.featured.list",
+    "description": "List the featured workflows for specified channels."
+  },
+  {
+    "method": "workflows.featured.remove",
+    "url": "https://api.slack.com/methods/workflows.featured.remove",
+    "description": "Remove featured workflows from a channel."
+  },
+  {
+    "method": "workflows.featured.set",
+    "url": "https://api.slack.com/methods/workflows.featured.set",
+    "description": "Set featured workflows for a channel."
+  },
+  {
+    "method": "workflows.stepCompleted",
+    "url": "https://api.slack.com/methods/workflows.stepCompleted",
+    "description": "Indicate that an app's step in a workflow completed execution."
+  },
+  {
+    "method": "workflows.stepFailed",
+    "url": "https://api.slack.com/methods/workflows.stepFailed",
+    "description": "Indicate that an app's step in a workflow failed to execute."
+  },
+  {
+    "method": "workflows.updateStep",
+    "url": "https://api.slack.com/methods/workflows.updateStep",
+    "description": "Update the configuration for a workflow step."
+  },
+  {
+    "method": "workflows.triggers.permissions.add",
+    "url": "https://api.slack.com/methods/workflows.triggers.permissions.add",
+    "description": "Allows users to run a trigger that has its permission type set to named_entities"
+  },
+  {
+    "method": "workflows.triggers.permissions.list",
+    "url": "https://api.slack.com/methods/workflows.triggers.permissions.list",
+    "description": "Returns the permission type of a trigger and if applicable, includes the entities that have been granted access"
+  },
+  {
+    "method": "workflows.triggers.permissions.remove",
+    "url": "https://api.slack.com/methods/workflows.triggers.permissions.remove",
+    "description": "Revoke an entity's access to a trigger that has its permission type set to named_entities"
+  },
+  {
+    "method": "workflows.triggers.permissions.set",
+    "url": "https://api.slack.com/methods/workflows.triggers.permissions.set",
+    "description": "Set the permission type for who can run a trigger"
+  },
+  {
+    "method": "im.list",
+    "url": "https://api.slack.com/methods/im.list",
+    "description": "Lists direct message channels for the calling user."
+  },
+  {
+    "method": "im.mark",
+    "url": "https://api.slack.com/methods/im.mark",
+    "description": "Sets the read cursor in a direct message channel."
+  },
+  {
+    "method": "mpim.list",
+    "url": "https://api.slack.com/methods/mpim.list",
+    "description": "Lists multiparty direct message channels for the calling user."
+  },
+  {
+    "method": "mpim.mark",
+    "url": "https://api.slack.com/methods/mpim.mark",
+    "description": "Sets the read cursor in a multiparty direct message channel."
+  }
+]
